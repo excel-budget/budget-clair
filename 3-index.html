@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Budget Clair+ : un modèle Excel simple et élégant pour organiser vos revenus, dépenses, factures et économies.">
+<meta name="theme-color" content="#102c28">
+<title>Budget Clair+ — Reprenez le contrôle de votre budget</title>
+<style>
+:root{--ink:#172b28;--muted:#667772;--green:#1d6254;--mint:#dff1e9;--cream:#f7f7f1;--gold:#e5b967;--white:#fff;--line:#e6ebe6;--shadow:0 24px 70px rgba(21,52,43,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:850;font-size:21px;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.brandmark{width:34px;height:34px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:18px}.navlinks{display:flex;gap:30px;color:#52645e;font-size:14px}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 21px;font-weight:750;font-size:14px;transition:.2s}.navcta,.btn-primary{background:var(--green);color:white;box-shadow:0 8px 20px #1d625426}.navcta:hover,.btn-primary:hover{background:#154d42;transform:translateY(-2px)}.btn-light{background:#fff;color:var(--green);border:1px solid #dce8e1}.hero{background:radial-gradient(circle at 85% 20%,#e0f0e8 0,transparent 32%),linear-gradient(120deg,#f8faf6,#f0f6f1);padding:76px 0 84px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;background:#e4f2eb;padding:8px 13px;border-radius:99px}.eyebrow i{width:7px;height:7px;border-radius:50%;background:#56a47c}.hero h1{font-size:clamp(42px,5.3vw,65px);line-height:1.05;letter-spacing:-2.8px;margin:22px 0 20px;max-width:620px}.hero h1 span{color:var(--green)}.lead{font-size:18px;color:#5d7069;max-width:540px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 20px}.micro{font-size:12px;color:#788780}.visual{position:relative;min-height:440px;display:grid;place-items:center}.dashboard{width:min(100%,500px);background:white;border:1px solid #e6ece7;border-radius:22px;box-shadow:var(--shadow);padding:24px;transform:rotate(1.2deg);position:relative;z-index:1}.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.dash-title{font-weight:800;font-size:15px}.pill{font-size:10px;background:#e8f4ed;color:#267254;padding:6px 10px;border-radius:99px;font-weight:800}.balance{background:var(--green);color:white;border-radius:16px;padding:20px;margin-bottom:15px}.balance small{opacity:.75}.balance strong{display:block;font-size:31px;letter-spacing:-1px;margin:4px 0}.balance-foot{font-size:11px;opacity:.8}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{border:1px solid var(--line);border-radius:13px;padding:14px}.stat small{color:#7a8982;font-size:11px}.stat b{display:block;font-size:18px;margin-top:3px}.positive{color:#25815d}.negative{color:#bd7950}.chartbox{margin-top:14px;border:1px solid var(--line);border-radius:13px;padding:14px}.chart-head{display:flex;justify-content:space-between;font-size:12px;font-weight:750}.bars{height:72px;display:flex;align-items:end;gap:9px;padding:8px 5px 0}.bars i{display:block;flex:1;background:#c5e1d3;border-radius:5px 5px 2px 2px}.bars i:nth-child(2n){background:#6ea78e}.float-note{position:absolute;right:-5px;bottom:36px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:var(--shadow);font-size:12px;font-weight:750;z-index:2}.float-note strong{display:block;color:#2d8a62;font-size:18px}.trust{padding:23px 0;border-bottom:1px solid var(--line)}.trust-row{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;color:#62736c;font-size:13px}.trust-row span{display:flex;align-items:center;gap:8px}.check{color:#2c8a61;font-weight:900}.section{padding:82px 0}.section.soft{background:var(--cream)}.center{text-align:center}.kicker{color:var(--green);font-size:12px;font-weight:850;letter-spacing:1.4px;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-1.5px;margin:12px auto 14px;max-width:700px}.sub{color:var(--muted);max-width:650px;margin:0 auto 42px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;border:1px solid var(--line);border-radius:17px;background:#fff}.feature-icon{width:43px;height:43px;border-radius:13px;background:#e5f2eb;color:var(--green);display:grid;place-items:center;font-size:20px}.feature h3{font-size:17px;margin:17px 0 7px}.feature p{font-size:14px;color:var(--muted);margin:0}.method{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.method h2{margin-left:0}.method p{color:var(--muted)}.rule{display:flex;gap:14px;align-items:flex-start;margin:22px 0}.rule-num{width:38px;height:38px;flex:none;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-weight:850}.rule b{display:block;margin-bottom:3px}.rule span{font-size:13px;color:var(--muted)}.donut-card{background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:22px;padding:28px}.donut{width:210px;height:210px;border-radius:50%;margin:12px auto 24px;background:conic-gradient(#1d6254 0 50%,#e5b967 50% 80%,#9dcbb4 80% 100%);display:grid;place-items:center}.donut:after{content:"50 / 30 / 20";width:132px;height:132px;border-radius:50%;background:white;display:grid;place-items:center;font-weight:850;font-size:19px}.legend{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.legend div{text-align:center;font-size:12px;color:var(--muted)}.legend b{display:block;color:var(--ink);font-size:16px}.included{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.included-panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}.included-list{list-style:none;padding:0;margin:20px 0 0}.included-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:10px}.included-list li:last-child{border:0}.mini-sheet{background:#f9fbf8;border:1px solid #e3ebe5;border-radius:14px;padding:18px;overflow:hidden}.sheet-head{font-weight:800;margin-bottom:15px}.sheet-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:5px;font-size:11px}.sheet-grid span{background:#fff;border:1px solid #e8eee9;padding:9px 7px;border-radius:5px}.sheet-grid span:first-child,.sheet-grid span:nth-child(2),.sheet-grid span:nth-child(3){background:#e5f1e9;font-weight:800}.testimonial-note{font-size:12px;color:#7a8982;margin-top:13px}.faq{max-width:780px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:750;cursor:pointer;list-style:none;display:flex;justify-content:space-between}.faq summary:after{content:"+";color:var(--green);font-size:20px}.faq details[open] summary:after{content:"−"}.faq p{color:var(--muted);font-size:14px;margin:12px 0 0}.final-cta{background:var(--green);color:white;border-radius:24px;padding:48px 25px;text-align:center}.final-cta h2{color:white;margin-top:0}.final-cta p{color:#d3e4dc;margin:0 auto 24px;max-width:580px}.final-cta .btn{background:white;color:var(--green)}footer{padding:30px 0;color:#7b8983;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{font-size:12px;color:#87938d;margin-top:12px}
+@media(max-width:800px){.navlinks{display:none}.hero{padding:55px 0}.hero-grid,.method,.included{grid-template-columns:1fr}.hero-grid{gap:20px}.visual{min-height:380px}.cards{grid-template-columns:1fr 1fr}.method{gap:25px}.section{padding:65px 0}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1140px)}nav{height:68px}.navcta{padding:10px 14px;font-size:12px}.hero h1{font-size:43px;letter-spacing:-2px}.lead{font-size:16px}.visual{min-height:330px}.dashboard{padding:16px}.float-note{right:0;bottom:12px}.cards{grid-template-columns:1fr}.trust-row{gap:13px;justify-content:flex-start}.section{padding:55px 0}.legend{gap:3px}.final-cta{padding:36px 18px}}
+</style>
+
+<!-- كود AdBlueMedia Content Locker -->
+<script type="text/javascript">
+var sjduQ_gNv_MJrNBc=
+{"it":4644910,"key":"69033"};
+</script>
+<script src="https://d1chbu4sfo2xhu.cloudfront.net/9a6f175.js"></script>
+<!-- نهاية الكود -->
+
+</head>
+<body>
+<header class="wrap">
+<nav>
+<a class="brand" href="#"><span class="brandmark">↗</span> Budget Clair<span style="color:#2d8067">+</span></a>
+<div class="navlinks"><a href="#avantages">Avantages</a><a href="#methode">Méthode 50/30/20</a><a href="#contenu">Contenu</a><a href="#faq">FAQ</a></div>
+<!-- تمت إضافة onclick="_qW()" هنا -->
+<a class="navcta" href="javascript:void(0)" onclick="_qW()">Télécharger le modèle ↗</a>
+</nav>
+</header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow"><i></i> Votre budget, enfin plus clair</div>
+<h1>Reprenez le contrôle de votre <span>argent.</span></h1>
+<p class="lead">Un modèle Excel simple et élégant pour suivre vos revenus, maîtriser vos dépenses et avancer vers vos objectifs d’épargne — mois après mois.</p>
+<div class="actions">
+<!-- تمت إضافة onclick="_qW()" هنا -->
+<a class="btn btn-primary" href="javascript:void(0)" onclick="_qW()">Télécharger le modèle Excel <span>↓</span></a>
+<a class="btn btn-light" href="#contenu">Découvrir le contenu</a></div>
+<div class="micro">✓ Format Excel · ✓ Facile à personnaliser · ✓ Utilisable immédiatement</div>
+</div>
+<div class="visual" aria-label="Aperçu illustratif du tableau de bord Budget Clair+">
+<div class="dashboard">
+<div class="dash-top"><div class="dash-title">Vue d’ensemble · Ce mois-ci</div><span class="pill">APERÇU</span></div>
+<div class="balance"><small>Solde disponible</small><strong>1 840,00 €</strong><div class="balance-foot">Exemple d’affichage — remplacez par vos données</div></div>
+<div class="stats"><div class="stat"><small>Revenus</small><b class="positive">+ 2 650 €</b></div><div class="stat"><small>Dépenses</small><b class="negative">− 810 €</b></div></div>
+<div class="chartbox"><div class="chart-head"><span>Suivi des dépenses</span><span style="color:#819088">Exemple</span></div><div class="bars"><i style="height:35%"></i><i style="height:58%"></i><i style="height:46%"></i><i style="height:78%"></i><i style="height:52%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:42%"></i></div></div>
+</div><div class="float-note">Objectif épargne<strong>+ 120 €</strong></div>
+</div>
+</div></section>
+<div class="trust"><div class="wrap trust-row"><span><b class="check">✓</b> Organisation simplifiée</span><span><b class="check">✓</b> Budget mensuel & hebdomadaire</span><span><b class="check">✓</b> Suivi des factures et dettes</span><span><b class="check">✓</b> Objectifs d’épargne</span></div></div>
+<section class="section" id="avantages"><div class="wrap center">
+<div class="kicker">Un outil pratique au quotidien</div><h2>Moins de stress financier. Plus de visibilité.</h2><p class="sub">Centralisez vos chiffres dans un seul fichier et prenez vos décisions avec une vision plus claire de votre situation.</p>
+<div class="cards">
+<div class="feature"><div class="feature-icon">▦</div><h3>Visualisez votre budget</h3><p>Retrouvez vos revenus, dépenses et solde dans un tableau de bord facile à lire.</p></div>
+<div class="feature"><div class="feature-icon">⌁</div><h3>Suivez vos dépenses</h3><p>Classez vos achats par catégories et repérez plus facilement où va votre argent.</p></div>
+<div class="feature"><div class="feature-icon">◷</div><h3>Anticipez vos échéances</h3><p>Gardez une vue sur vos factures, paiements et dettes à suivre.</p></div>
+<div class="feature"><div class="feature-icon">◎</div><h3>Préparez vos économies</h3><p>Définissez des objectifs et suivez votre progression au fil des mois.</p></div>
+<div class="feature"><div class="feature-icon">▤</div><h3>Planifiez chaque semaine</h3><p>Organisez les dépenses de la semaine sans perdre de vue votre budget mensuel.</p></div>
+<div class="feature"><div class="feature-icon">♡</div><h3>Adaptez-le à votre foyer</h3><p>Personnalisez les catégories selon votre vie personnelle, familiale ou à deux.</p></div>
+</div></div></section>
+<section class="section soft" id="methode"><div class="wrap method">
+<div><div class="kicker">Une méthode facile à comprendre</div><h2>Commencez avec la règle 50 / 30 / 20.</h2><p>Une méthode indicative pour répartir vos revenus et construire un budget équilibré. Vous pouvez ajuster les proportions à votre réalité.</p>
+<div class="rule"><div class="rule-num">50%</div><div><b>Besoins essentiels</b><span>Logement, alimentation, transport, factures et dépenses indispensables.</span></div></div>
+<div class="rule"><div class="rule-num">30%</div><div><b>Envies et loisirs</b><span>Sorties, abonnements, achats personnels et activités.</span></div></div>
+<div class="rule"><div class="rule-num">20%</div><div><b>Épargne et projets</b><span>Épargne de précaution, remboursement supplémentaire et projets futurs.</span></div></div>
+</div>
+<div class="donut-card"><div class="center" style="font-weight:800">Répartition indicative du revenu</div><div class="donut"></div><div class="legend"><div><b>50%</b>Besoins</div><div><b>30%</b>Envies</div><div><b>20%</b>Épargne</div></div></div>
+</div></section>
+<section class="section" id="contenu"><div class="wrap included">
+<div><div class="kicker">Votre fichier en détail</div><h2>Tout le nécessaire, au même endroit.</h2><p style="color:var(--muted)">Le classeur est organisé en feuilles distinctes pour vous aider à suivre votre budget sans multiplier les fichiers.</p>
+<ul class="included-list"><li><span class="check">✓</span> Tableau de bord et vue d’ensemble</li><li><span class="check">✓</span> Enregistrement des transactions</li><li><span class="check">✓</span> Budget mensuel par catégorie</li><li><span class="check">✓</span> Suivi hebdomadaire</li><li><span class="check">✓</span> Factures et dettes</li><li><span class="check">✓</span> Objectifs d’épargne</li></ul>
+<div class="actions">
+<!-- تمت إضافة onclick="_qW()" هنا -->
+<a class="btn btn-primary" href="javascript:void(0)" onclick="_qW()">Obtenir le fichier Excel ↓</a></div>
+</div>
+<div class="included-panel"><div class="mini-sheet"><div class="sheet-head">Budget mensuel — Aperçu</div><div class="sheet-grid"><span>Catégorie</span><span>Prévu</span><span>Réel</span><span>Logement</span><span>750 €</span><span>740 €</span><span>Courses</span><span>320 €</span><span>298 €</span><span>Transport</span><span>120 €</span><span>110 €</span><span>Loisirs</span><span>100 €</span><span>85 €</span><span>Épargne</span><span>250 €</span><span>250 €</span></div></div><p class="testimonial-note">Aperçu graphique à titre illustratif. Les montants affichés sont des exemples et ne représentent pas des résultats clients.</p></div>
+</div></section>
+<section class="section soft" id="faq"><div class="wrap"><div class="center"><div class="kicker">Questions fréquentes</div><h2>Avant de commencer</h2><p class="sub">Quelques précisions pour utiliser votre modèle sereinement.</p></div>
+<div class="faq">
+<details><summary>Ai-je besoin de connaissances avancées sur Excel ?</summary><p>Non. Le classeur est conçu pour une utilisation simple. Vous pouvez commencer en renseignant vos revenus et vos dépenses, puis personnaliser les catégories selon vos besoins.</p></details>
+<details><summary>Puis-je l’utiliser pour un budget familial ou à deux ?</summary><p>Oui. Vous pouvez adapter les catégories et les lignes de suivi à un budget personnel, familial ou partagé.</p></details>
+<details><summary>Le fichier est-il modifiable ?</summary><p>Oui. Il s’agit d’un fichier Excel que vous pouvez personnaliser. Certaines fonctions peuvent varier selon le logiciel utilisé pour l’ouvrir.</p></details>
+<details><summary>Est-ce un conseil financier personnalisé ?</summary><p>Non. Budget Clair+ est un outil d’organisation et de suivi. La règle 50/30/20 est une méthode indicative à adapter à votre situation.</p></details>
+</div></div></section>
+<section class="section"><div class="wrap"><div class="final-cta"><h2>Votre budget mérite un nouveau départ.</h2><p>Commencez dès maintenant à organiser vos revenus, vos dépenses et vos objectifs avec Budget Clair+.</p>
+<!-- تمت إضافة onclick="_qW()" هنا -->
+<a class="btn" href="javascript:void(0)" onclick="_qW()">Télécharger le modèle Excel ↓</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Budget Clair+. Tous droits réservés.</span><span>Un outil pratique pour mieux organiser votre budget.</span></div></footer>
+</body></html>
